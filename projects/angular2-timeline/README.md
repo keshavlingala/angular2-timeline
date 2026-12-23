@@ -1,5 +1,7 @@
 # angular2-timeline
 
+> This library is no longer maintained. It targets Angular 10. For newer versions, the [write-up](https://keshav.codes/angular2-timeline/) includes a small standalone component you can copy.
+
 ## Usage & Demo
 Sample Demo
 ### [Demo](http://keshavlingala.github.io/angular2-timeline/)  
