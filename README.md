@@ -86,6 +86,18 @@ set dots color for each item as HEX code
 </timeline>
 ```  
 
+change the orientation of the timeline (default is `vertical`)
+```html
+<timeline orientation="horizontal">
+    <timeline-item>
+        <!--Your Content Goes Here-->
+    </timeline-item>
+    <timeline-item>
+        <!--Your Content Goes Here-->
+    </timeline-item>
+</timeline>
+```
+
 # Features
 - Mobile Responsive
 - Customizable colors for each timeline item
